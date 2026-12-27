@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Assignment 1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><a href="#">Home</a><a href="#">Lectures</a><a href="#">Assignments</a><a href="#">Final Project</a></nav>
+
+<main>
+<h1>CSS Assignment 1: Static Web: HTML/CSS</h1>
+<p class="due">Due Sunday, December 27th 2020, 11:59pm PST</p>
+
+<h2>Introduction</h2>
+<p>This is a multi-part assignment with the objective of making you comfortable working with HTML and CSS. By the end of the assignment, you will have styled some rectangular blocks and created a simple version of Twitter's home page.</p>
+<p>If this assignment seems overwhelming to you, please come see a TA at TA hours to talk through some strategies for tackling it. We expect this assignment to be a time-consuming assignment as we cover a lot of fundamental techniques. But with a good strategy, it can be finished in a reasonable amount of time.</p>
+<p>Note: Only CSS and HTML will be used for this assignment. If you want to use JavaScript (or libraries such as jQuery) then feel free to, but we will only be grading correctness on your CSS and HTML.</p>
+<p>If you can, <b>Start Early!</b></p>
+
+<h2>Part One</h2>
+<h3>Specifications</h3>
+<p>Now that you understand some of the basics of HTML and CSS, let's take a look at how to align HTML elements. There are multiple ways to align HTML elements, but in this part, we recommend using flexboxes as they are widely used in modern web development (for example Bootstrap V5 is built on top of flexboxes).</p>
+<p>Refer to this great webpage on how to use flexboxes: <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">CSS Flexbox Guide</a>.</p>
+<p>Also feel free to use online resources such as Stack Overflow, MDN, W3, and Google for reference.</p>
+<p>When you open the provided HTML file <code>party/index.html</code>, it should look like this:</p>
+
+<div class="demo"><p class="cap">Assignment 1</p><p class="cap">Provided Examples</p><p class="lbl">Box 1</p><div class="box "><div class="red half"></div>
+<div class="blue half"></div>
+</div><p class="lbl">Box 2</p><div class="box end"><div class="blue w"></div>
+</div><p class="cap">Student TODOs</p><p class="lbl">Box 3</p><div class="box "></div>
+<p class="lbl">Box 4</p><div class="box "></div>
+<p class="lbl">Box 5</p><div class="box "></div>
+<p class="lbl">Box 6</p><div class="box "></div>
+<p class="lbl">Box 7</p><div class="box "></div>
+<p class="lbl">Box 8</p><div class="box "></div>
+<p class="lbl">Box 9</p><div class="box "></div>
+</div>
+<hr>
+<p>As you can see, there are 9 rectangles. The styling and makeup of the first two rectangles are already built for you. Your task is to apply stylings and add div elements inside of the next 7 green rectangular blocks to create a webpage that looks like this:</p>
+
+<div class="demo"><p class="cap">Assignment 1</p><p class="cap">Provided Examples</p><p class="lbl">Box 1</p><div class="box "><div class="red half"></div>
+<div class="blue half"></div>
+</div><p class="lbl">Box 2</p><div class="box end"><div class="blue w"></div>
+</div><p class="cap">Student TODOs</p><p class="lbl">Box 3</p><div class="box between"><div class="red w"></div>
+<div class="blue w"></div>
+</div><p class="lbl">Box 4</p><div class="box "><div class="red grow"></div>
+<div class="blue w"></div>
+</div><p class="lbl">Box 5</p><div class="box center"><div class="red sq"></div>
+</div><p class="lbl">Box 6</p><div class="box "><div class="red grow"></div>
+<div class="blue w"></div>
+<div class="red grow"></div>
+</div><p class="lbl">Box 7</p><div class="box "><div class="red w"></div>
+<div class="grow stripes"><div class="blue bar"></div>
+<div class="blue bar"></div>
+</div></div>
+<p class="lbl">Box 8</p><div class="box between"><div class="orange w"></div>
+<div class="orange w"></div>
+<div class="orange w"></div>
+<div class="orange w"></div>
+<div class="orange w"></div>
+</div><p class="lbl">Box 9</p><div class="box between gap"><div class="orange grow"></div>
+<div class="orange grow"></div>
+<div class="orange grow"></div>
+<div class="orange grow"></div>
+<div class="orange grow"></div>
+</div></div>
+<p>Note that these rectangular blocks should be responsive. Here is what they look like when the window is thinner:</p>
+<div class="demo thin"><p class="cap">Assignment 1</p><p class="cap">Provided Examples</p><p class="lbl">Box 1</p><div class="box "><div class="red half"></div>
+<div class="blue half"></div>
+</div><p class="lbl">Box 2</p><div class="box end"><div class="blue w"></div>
+</div><p class="cap">Student TODOs</p><p class="lbl">Box 3</p><div class="box between"><div class="red w"></div>
+<div class="blue w"></div>
+</div><p class="lbl">Box 4</p><div class="box "><div class="red grow"></div>
+<div class="blue w"></div>
+</div><p class="lbl">Box 5</p><div class="box center"><div class="red sq"></div>
+</div><p class="lbl">Box 6</p><div class="box "><div class="red grow"></div>
+<div class="blue w"></div>
+<div class="red grow"></div>
+</div><p class="lbl">Box 7</p><div class="box "><div class="red w"></div>
+<div class="grow stripes"><div class="blue bar"></div>
+<div class="blue bar"></div>
+</div></div>
+<p class="lbl">Box 8</p><div class="box between"><div class="orange w"></div>
+<div class="orange w"></div>
+<div class="orange w"></div>
+<div class="orange w"></div>
+<div class="orange w"></div>
+</div><p class="lbl">Box 9</p><div class="box between gap"><div class="orange grow"></div>
+<div class="orange grow"></div>
+<div class="orange grow"></div>
+<div class="orange grow"></div>
+<div class="orange grow"></div>
+</div></div>
+
+<p>We will describe how each row will behave dynamically and provide some hints for a possible approach:</p>
+<ol start="3">
+<li><p>For the third row, the red and blue end rectangles should remain the same width, and the green space should shrink.</p>
+<p>Possible Approach: Have a div with a red background and a div with a blue background, both with fixed width. Use an appropriate value for <a href="#">Justify Content</a>.</p></li>
+<li><p>For the fourth row, the blue end rectangle should remain the same width, and the red rectangle should shrink.</p>
+<p>Possible Approach: Have a div with a red background and a div with a blue background. Have a fixed width on the blue div. Use <a href="#">flex-grow</a>.</p></li>
+<li><p>For the fifth row, the red square should remain the same size, but always remain in the center of the green rectangle.</p>
+<p>Hint: Think about how to keep a div fixed size and how to align something in the absolute center of the parent element.</p></li>
+<li><p>For the sixth row, the blue rectangle should remain the same size, while the red rectangles should shrink. The blue rectangle should remain in the center of the row.</p>
+<p>Hint: Use two red divs.</p></li>
+<li><p>For the seventh row, the red rectangle should remain the same width.</p>
+<p>Hint: Nest divs and use <code>background-color: transparent</code>.</p></li>
+<li><p>For the eighth row, the orange rectangles should remain the same size while the green space between them shrinks.</p></li>
+<li><p>For the ninth row, the green space between the orange rectangles should remain the same width while the orange rectangles narrow.</p></li>
+</ol>
+<p>The examples as provided with the first two rectangular blocks use flexboxes. You are not required to use flexboxes for the next 7 rows, but we recommend it as it will also be useful in part 2 of this assignment.</p>
+<p>You should only have to use the <code>div</code> html element to complete this assignment. Also, <b>none of the divs you create inside of the provided wrapper divs should have <code>background-color: green;</code></b>. But it is safe to specify non-green background colors for any divs, including the wrapper.</p>
+<p>Try to style the boxes as closely to the solution image as possible (don't worry about getting exact dimensions or rgb values. We care about what structure, CSS styles you used, and the dynamic behavior of the page. However just for reference,</p>
+<ul>
+<li>The color of the boxes we used are <code>background-color:</code> <span class="chip red">red</span>, <span class="chip blue">blue</span>, and <span class="chip orange">orange</span></li>
+<li>Some width/height values we used are <code>8px</code>, <code>30px</code>, <code>60px</code></li>
+</ul>
+<p>You are not required to use Bootstrap in this part. You can use it if you want, but we actually recommend writing plain CSS. Just for this part, inline CSS is acceptable, but you should generally avoid using inline CSS in the future.</p>
+
+<h2>General Notes</h2>
+<p>As a reminder, it's a good idea to run your HTML and CSS syntax through validators. You should also consider using an accessibility checker (such as WAVE).</p>
+
+<h2>Troubleshooting</h2>
+<p>There are hundreds of HTML and CSS tags, properties, and values, and CIS*22 does not expect students to learn each one by heart. However, this assignment and the first lab are intended for you to intuitively understand the languages, and to be proficient at knowing how to tackle a design by the end of the semester.</p>
+<p>If you're having problems, there are many guides on HTML and CSS online (CSSTricks and MDN are your friends), as well as on our resources page.</p>
+<p>As always, if you are stuck on a particular part, you can always talk to the friendly TAs or ask questions on course piazza (check your email for a signup link).</p>
+<p><b>As a general rule of thumb, do not expect TAs to be able to solve every web problem you have. Even the most adept web developer can struggle a lot with specific CSS rules to use.</b></p>
+</main>
+
+<footer><p>&copy; 2020 | Muhammad Umair Ahmad</p><a href="#">www.umairahmad.net</a></footer>
+</body>
+</html>
